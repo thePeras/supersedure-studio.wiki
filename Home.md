@@ -1,6 +1,6 @@
 # 🔗[Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio)
 
-# [Beekeeper Studio Description](./Description)
+# Beekeeper Studio Description
 ![main-dark-4a9d553efc2856d03967ef19a6da61a030bf1b3bba584c4faf720d00262ad5fd1c405821e62dc220cca2579f95d7f56a1048ca02690a52aac44312e44b66b7f8](https://github.com/user-attachments/assets/f2d7f0d4-1cf3-4933-b080-08240a19c6f3)
 
 ## What is Beekeeper Studio?
