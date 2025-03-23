@@ -24,14 +24,14 @@ This issue may not depend on the operating system, but the reporter also leaves 
 - App Version: 4.6.8
 - Database Technology: Postgres 14.10
 
-#### Here are the screenshots of the relevant steps:
+**Here are the screenshots of the relevant steps:**
 
 <img width="500" alt="1" src="https://github.com/user-attachments/assets/f5cd95c4-a7ac-4391-9b14-a134b771c7ee" />
 <img width="500" alt="2" src="https://github.com/user-attachments/assets/f2ca977b-a6a0-46d9-b7b1-a9eae05cd4e8" />
 <img width="500" alt="3" src="https://github.com/user-attachments/assets/427db34d-a5ba-44aa-827f-baac88cc60bb" />
 <img width="500" alt="4" src="https://github.com/user-attachments/assets/e76f0fd7-9e9f-474b-a686-ccff282dfe3d" />
 
-#### Expected Behavior (with a yellow key icon close to `my_key`):
+**Expected Behavior (with a yellow key icon close to `my_key`):**
 
 <img width="1000" alt="5" src="https://github.com/user-attachments/assets/82fd4129-b864-4390-b192-ca2b61e0068e" />
 
