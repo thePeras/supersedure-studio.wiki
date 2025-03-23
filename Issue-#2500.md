@@ -1,6 +1,6 @@
 # Issue & Requirements
 
-Issue **#2834** describes a bug related between tab updates.
+Issue **#2500** describes a bug related between tab updates.
 
 When two table tabs are open and a foreign or primary key is created, the second tab fails to insert a column icon after the **"Refresh Table"** action.
 
