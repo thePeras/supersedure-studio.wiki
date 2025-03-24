@@ -108,4 +108,4 @@ setColumns() updates the Tabulator view using the already updated local keys.
 
 # Pull Request
 
-Proposed fix submitted in the [#2928 PR](https://github.com/beekeeper-studio/beekeeper-studio/pull/2928).
+Proposed fix submitted in the [#2928](https://github.com/beekeeper-studio/beekeeper-studio/pull/2928) PR.
