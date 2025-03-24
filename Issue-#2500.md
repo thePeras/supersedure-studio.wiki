@@ -1,6 +1,6 @@
 # Issue & Requirements
 
-Issue **#2500** describes a bug related between tab updates.
+Issue [#2500](https://github.com/beekeeper-studio/beekeeper-studio/issues/2500) describes a bug related between tab updates.
 
 When two table tabs are open and a foreign or primary key is created, the second tab fails to insert a column icon after the **"Refresh Table"** action.
 
@@ -108,4 +108,4 @@ setColumns() updates the Tabulator view using the already updated local keys.
 
 # Pull Request
 
-(to be submited 😃)
+Proposed fix submitted in the [#2928 PR](https://github.com/beekeeper-studio/beekeeper-studio/pull/2928).
