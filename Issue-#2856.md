@@ -228,4 +228,4 @@ This hides the connection details while hovering when Streamer Mode is on.
 
 # Pull Request
 
-Proposed fix submitted in the [insert PR number](pr link) PR
+Proposed fix submitted in the [#2934](https://github.com/beekeeper-studio/beekeeper-studio/pull/2934) PR
