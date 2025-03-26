@@ -72,27 +72,27 @@ The files related to the issue are:
 - **TabQueryEditor.vue** – A Vue.js component for the Query Tab, where the SQL query is written and executed.
 
 # Design of the fix
-
-A deep understanding of the current code was needed in order to solve the issue in the best way possible. To be honest, the code seems too complex and disorganized, but with time, things became clear. Because it uses Vue, it's important to understand how Vue works, including rendering methods, view updates, and the state mechanism in use. It turns out this project uses Vuex state management, where a folder called `store` with an `index.ts` file defines all the states and exposes important methods.
-
 Below are some diagrams to explain the process before the fix and where it fails.
 
 # **State Diagram**
 <img width="1000" src="https://res.cloudinary.com/dxib0srtu/image/upload/v1742992151/beekeeper-studio/state_diagram_oebauh.png" />
 
+***
+
+* The state diagram map out all possible outcomes of a query. Starting from an **idle state**, the system transitions to **"running"** when a query begins. From there, it should branch into three paths: **success (if the query completes)**, **cancellation (if the user stops it)**, or **error (if it fails)**. All paths must eventually return to the idle state, ready for new actions. _A note should explain that during the "running" state, the cancel button remains visible and functional._
+
 # **Sequence Diagram**
 <img width="1000" src="https://res.cloudinary.com/dxib0srtu/image/upload/v1742992151/beekeeper-studio/sequence_diagram_gisgfq.png" />
+
+***
+
+* The sequence diagram show how the system handles overlapping query requests. When a user runs a query **(Query 1)** and then starts a second query **(Query 2)** before the first finishes, the system cancels **Query 1** automatically before executing **Query 2**. This ensures only one query runs at a time, and users never lose the ability to cancel an ongoing operation. The final results shown should always reflect the most recent query.
 
 # **Class Diagram**
 <img width="1000" src="https://res.cloudinary.com/dxib0srtu/image/upload/v1742992151/beekeeper-studio/class_diagram_zx7viq.png" />
 
 
 ***
-
-# **Diagram Verification Overview**
-* The sequence diagram show how the system handles overlapping query requests. When a user runs a query **(Query 1)** and then starts a second query **(Query 2)** before the first finishes, the system cancels **Query 1** automatically before executing **Query 2**. This ensures only one query runs at a time, and users never lose the ability to cancel an ongoing operation. The final results shown should always reflect the most recent query.
-
-* The state diagram map out all possible outcomes of a query. Starting from an **idle state**, the system transitions to **"running"** when a query begins. From there, it should branch into three paths: **success (if the query completes)**, **cancellation (if the user stops it)**, or **error (if it fails)**. All paths must eventually return to the idle state, ready for new actions. _A note should explain that during the "running" state, the cancel button remains visible and functional._
 
 * The class diagram should illustrate the relationships between the core components. The QueryEditor must connect to both the Connection (which talks to the database) and the Query (which represents the running operation). Key actions like "execute" and "cancel" should appear as methods in their respective classes, showing how the editor controls query execution. Arrows between boxes should clarify which components interact, ensuring the design matches the actual code structure.
 
@@ -176,4 +176,4 @@ async submitQuery(rawQuery, fromModal = false) {
 
 # Pull Request
 
-Proposed fix submitted in the ....
+Proposed fix submitted in the [#2940](https://github.com/beekeeper-studio/beekeeper-studio/pull/2940)
