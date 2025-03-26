@@ -24,7 +24,9 @@ TL;DR: If a new query refreshes the results pane, the "Cancel" button disappears
 
 **Screenshots / Gifs**
 ### See video below:
-[![Video Title](https://img.youtube.com/vi/jYe6VeFyXd8/0.jpg)](https://www.youtube.com/watch?v=jYe6VeFyXd8)
+
+https://github.com/user-attachments/assets/0c51342f-4b41-43bf-9fd1-c428e58cc13f
+
 ***
 
 **Version Information**
