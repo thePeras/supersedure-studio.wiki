@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/0c51342f-4b41-43bf-9fd1-c428e58cc13f
 * Queries:
 
 ***
-```
+```SQL
 WITH RECURSIVE series(n) AS (
     SELECT 1
     UNION ALL
