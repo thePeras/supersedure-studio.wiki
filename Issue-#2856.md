@@ -312,12 +312,12 @@ Toggles the privacyMode state by inverting its current value and committing the 
 
 | Hidden Host / Port / DB in Saved Connections | The pop-up with the full URL on Hover |
 |-|-|
-|![image](https://github.com/user-attachments/assets/d6be5cb4-9d4c-4414-a088-48b65fefe9a4) | ![image](https://github.com/user-attachments/assets/ac3af386-c220-4392-b3bf-a582f87c1632)|
+|![image](https://github.com/user-attachments/assets/d6be5cb4-9d4c-4414-a088-48b65fefe9a4) | ![image](https://github.com/user-attachments/assets/b005b9d7-f3f8-424d-843b-a520b3a015cd)|
 | Fig.10 - Hidden Feature 1 | Fig.11 - Hidden Feature 2 |
 
 | Host / Port / DB in Connection Settings |  URL when hovering over the DB name after connecting |
 | - | - |
-|![image](https://github.com/user-attachments/assets/873c0646-028e-4907-a9e5-33e27cf1b4a2) | ![image](https://github.com/user-attachments/assets/1a458ad3-0270-4b0e-bbd3-9b818b748b6f) |
+|![image](https://github.com/user-attachments/assets/873c0646-028e-4907-a9e5-33e27cf1b4a2) | ![image](https://github.com/user-attachments/assets/0617a437-71a7-4562-9057-025413c16eb1) |
 | Fig.12 - Hidden Feature 3 | Fig.13 - Hidden Feature 4 |
 
 # Pull Request
